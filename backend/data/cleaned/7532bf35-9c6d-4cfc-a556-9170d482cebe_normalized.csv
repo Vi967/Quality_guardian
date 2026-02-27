@@ -1,0 +1,6 @@
+company_name,location,head_office,employee,suboffice_name,phone_number
+abc,pollachi,chennai,-0.4472135954999579,xyz,1.7888543819998317
+xyz,udumalpet,coimbatore,-0.4472135954999579,abc,-0.4472135954999579
+xxxxx,chennai,tiruppur,1.7888543819998317,null,-0.4472135954999579
+vvvvvv,coimbatore,udumalpet,-0.4472135954999579,null,-0.4472135954999579
+adssdf,tiruppur,pollachi,-0.4472135954999579,null,-0.4472135954999579

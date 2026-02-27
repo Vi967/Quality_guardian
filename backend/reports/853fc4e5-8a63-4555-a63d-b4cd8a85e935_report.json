@@ -1,0 +1,150 @@
+{
+  "report_id": "report_853fc4e5-8a63-4555-a63d-b4cd8a85e935_20251225_172154",
+  "generated_at": "2025-12-25T17:21:54.012950",
+  "dataset_info": {
+    "dataset_id": "853fc4e5-8a63-4555-a63d-b4cd8a85e935",
+    "filename": "example.csv.xlsx",
+    "records": 5,
+    "columns": [
+      "company_name",
+      "location",
+      "head_office",
+      "employee",
+      "suboffice_name",
+      "phone_number"
+    ],
+    "uploaded_at": "2025-12-25T17:21:53.861964"
+  },
+  "quality_analysis": {
+    "total_issues": 11,
+    "issues_by_type": {
+      "missing": 3,
+      "invalid": 0,
+      "outlier": 0,
+      "format": 0,
+      "duplicate": 0
+    },
+    "quality_score": 43.33,
+    "column_stats": {
+      "company_name": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 5
+      },
+      "location": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 5
+      },
+      "head_office": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 5
+      },
+      "employee": {
+        "missing_values": 4,
+        "data_type": "float64",
+        "unique_values": 1,
+        "mean": 5.0,
+        "std": null,
+        "min": 5.0,
+        "max": 5.0,
+        "median": 5.0
+      },
+      "suboffice_name": {
+        "missing_values": 3,
+        "data_type": "object",
+        "unique_values": 2
+      },
+      "phone_number": {
+        "missing_values": 4,
+        "data_type": "float64",
+        "unique_values": 1,
+        "mean": 1234567890.0,
+        "std": null,
+        "min": 1234567890.0,
+        "max": 1234567890.0,
+        "median": 1234567890.0
+      }
+    },
+    "detailed_issues": [
+      {
+        "id": 1,
+        "row": "multiple",
+        "field": "employee",
+        "issue_type": "missing",
+        "description": "4 missing values (80.0%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 2,
+        "row": "multiple",
+        "field": "suboffice_name",
+        "issue_type": "missing",
+        "description": "3 missing values (60.0%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 3,
+        "row": "multiple",
+        "field": "phone_number",
+        "issue_type": "missing",
+        "description": "4 missing values (80.0%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      }
+    ],
+    "summary": {
+      "total_rows": 5,
+      "total_columns": 6,
+      "total_cells": 30,
+      "missing_cells": 11,
+      "duplicate_rows": 0,
+      "data_completeness": 63.33
+    }
+  },
+  "recommendations": [
+    {
+      "type": "missing_values",
+      "priority": "high",
+      "description": "Found 11 missing values",
+      "action": "Use cleaning function to fill missing values",
+      "confidence": 85
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'employee' has 4 missing values",
+      "action": "Fill missing values in 'employee' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'suboffice_name' has 3 missing values",
+      "action": "Fill missing values in 'suboffice_name' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'phone_number' has 4 missing values",
+      "action": "Fill missing values in 'phone_number' column",
+      "confidence": 75
+    },
+    {
+      "type": "overall_quality",
+      "priority": "high",
+      "description": "Low quality score: 43.33/100",
+      "action": "Apply comprehensive cleaning and normalization",
+      "confidence": 80
+    }
+  ],
+  "cleaned_data_available": true,
+  "normalized_data_available": true
+}

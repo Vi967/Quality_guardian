@@ -1,0 +1,71 @@
+.quality-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.meter-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meter-container.small svg {
+  width: 96px;
+  height: 96px;
+}
+
+.meter-container.medium svg {
+  width: 144px;
+  height: 144px;
+}
+
+.meter-container.large svg {
+  width: 216px;
+  height: 216px;
+}
+
+.meter-background {
+  fill: none;
+  stroke: #f1f5f9;
+}
+
+.meter-progress {
+  fill: none;
+  transition: stroke-dashoffset 0.8s ease, stroke 0.8s ease;
+}
+
+.meter-score {
+  position: absolute;
+  text-align: center;
+}
+
+.score-number {
+  font-size: 2em;
+  font-weight: 700;
+  color: #1e293b;
+  display: block;
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 0.875em;
+  color: #64748b;
+  display: block;
+  margin-top: 4px;
+}
+
+.meter-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 200px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.label-poor { color: #ef4444; }
+.label-good { color: #f59e0b; }
+.label-excellent { color: #10b981; }

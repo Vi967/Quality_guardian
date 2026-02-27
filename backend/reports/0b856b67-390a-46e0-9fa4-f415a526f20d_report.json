@@ -1,0 +1,488 @@
+{
+  "report_id": "report_0b856b67-390a-46e0-9fa4-f415a526f20d_20251225_180350",
+  "generated_at": "2025-12-25T18:03:50.427637",
+  "dataset_info": {
+    "dataset_id": "0b856b67-390a-46e0-9fa4-f415a526f20d",
+    "filename": "Company_Issues(Company_Issues) (1)(Company_Issues(Company_Issues) ).csv",
+    "records": 7816,
+    "columns": [
+      "id",
+      "company_name",
+      "address_1",
+      "address_2",
+      "id1",
+      "company_name1",
+      "address_3",
+      "address_4",
+      "id2",
+      "company_name2",
+      "address_5",
+      "address_6",
+      "id3",
+      "company_name3",
+      "address_7",
+      "address_8",
+      "id4",
+      "company_name4"
+    ],
+    "uploaded_at": "2025-12-25T18:03:49.568711"
+  },
+  "quality_analysis": {
+    "total_issues": 35948,
+    "issues_by_type": {
+      "missing": 16,
+      "invalid": 1,
+      "outlier": 2,
+      "format": 1,
+      "duplicate": 0
+    },
+    "quality_score": 54.91,
+    "column_stats": {
+      "id": {
+        "missing_values": 0,
+        "data_type": "int64",
+        "unique_values": 7816,
+        "mean": 3908.5,
+        "std": 2256.4291849439164,
+        "min": 1.0,
+        "max": 7816.0,
+        "median": 3908.5
+      },
+      "company_name": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 6680
+      },
+      "address_1": {
+        "missing_values": 260,
+        "data_type": "object",
+        "unique_values": 7160
+      },
+      "address_2": {
+        "missing_values": 7251,
+        "data_type": "object",
+        "unique_values": 512
+      },
+      "id1": {
+        "missing_values": 1657,
+        "data_type": "object",
+        "unique_values": 4123
+      },
+      "company_name1": {
+        "missing_values": 187,
+        "data_type": "object",
+        "unique_values": 5527
+      },
+      "address_3": {
+        "missing_values": 191,
+        "data_type": "object",
+        "unique_values": 760
+      },
+      "address_4": {
+        "missing_values": 191,
+        "data_type": "object",
+        "unique_values": 89
+      },
+      "id2": {
+        "missing_values": 191,
+        "data_type": "object",
+        "unique_values": 4
+      },
+      "company_name2": {
+        "missing_values": 190,
+        "data_type": "object",
+        "unique_values": 12
+      },
+      "address_5": {
+        "missing_values": 5640,
+        "data_type": "object",
+        "unique_values": 8
+      },
+      "address_6": {
+        "missing_values": 2477,
+        "data_type": "object",
+        "unique_values": 3538
+      },
+      "id3": {
+        "missing_values": 1959,
+        "data_type": "float64",
+        "unique_values": 5509,
+        "mean": 1969311997.9544134,
+        "std": 1256928828.8838863,
+        "min": 142085814.0,
+        "max": 8719846583.0,
+        "median": 1642260430.0
+      },
+      "company_name3": {
+        "missing_values": 216,
+        "data_type": "object",
+        "unique_values": 7
+      },
+      "address_7": {
+        "missing_values": 5899,
+        "data_type": "object",
+        "unique_values": 1533
+      },
+      "address_8": {
+        "missing_values": 4179,
+        "data_type": "object",
+        "unique_values": 2123
+      },
+      "id4": {
+        "missing_values": 4179,
+        "data_type": "float64",
+        "unique_values": 97,
+        "mean": 20.611218036843553,
+        "std": 19.563837724441427,
+        "min": 0.0,
+        "max": 137.0,
+        "median": 15.0
+      },
+      "company_name4": {
+        "missing_values": 636,
+        "data_type": "object",
+        "unique_values": 1236
+      }
+    },
+    "detailed_issues": [
+      {
+        "id": 1,
+        "row": "multiple",
+        "field": "address_1",
+        "issue_type": "missing",
+        "description": "260 missing values (3.3%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 2,
+        "row": "multiple",
+        "field": "address_2",
+        "issue_type": "missing",
+        "description": "7251 missing values (92.8%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 3,
+        "row": "multiple",
+        "field": "id1",
+        "issue_type": "missing",
+        "description": "1657 missing values (21.2%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 75,
+        "severity": "medium"
+      },
+      {
+        "id": 4,
+        "row": "multiple",
+        "field": "company_name1",
+        "issue_type": "missing",
+        "description": "187 missing values (2.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 5,
+        "row": "multiple",
+        "field": "address_3",
+        "issue_type": "missing",
+        "description": "191 missing values (2.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 6,
+        "row": "multiple",
+        "field": "address_4",
+        "issue_type": "missing",
+        "description": "191 missing values (2.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 7,
+        "row": "multiple",
+        "field": "id2",
+        "issue_type": "missing",
+        "description": "191 missing values (2.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 8,
+        "row": "multiple",
+        "field": "company_name2",
+        "issue_type": "missing",
+        "description": "190 missing values (2.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 9,
+        "row": "multiple",
+        "field": "address_5",
+        "issue_type": "missing",
+        "description": "5640 missing values (72.2%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 10,
+        "row": "multiple",
+        "field": "address_6",
+        "issue_type": "missing",
+        "description": "2477 missing values (31.7%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 75,
+        "severity": "medium"
+      },
+      {
+        "id": 11,
+        "row": "multiple",
+        "field": "id3",
+        "issue_type": "missing",
+        "description": "1959 missing values (25.1%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 75,
+        "severity": "medium"
+      },
+      {
+        "id": 12,
+        "row": "multiple",
+        "field": "company_name3",
+        "issue_type": "missing",
+        "description": "216 missing values (2.8%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 13,
+        "row": "multiple",
+        "field": "address_7",
+        "issue_type": "missing",
+        "description": "5899 missing values (75.5%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 14,
+        "row": "multiple",
+        "field": "address_8",
+        "issue_type": "missing",
+        "description": "4179 missing values (53.5%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 15,
+        "row": "multiple",
+        "field": "id4",
+        "issue_type": "missing",
+        "description": "4179 missing values (53.5%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 16,
+        "row": "multiple",
+        "field": "company_name4",
+        "issue_type": "missing",
+        "description": "636 missing values (8.1%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 17,
+        "row": "multiple",
+        "field": "company_name",
+        "issue_type": "invalid",
+        "description": "Mixed data types: 2 numeric-like values in string column",
+        "suggested_fix": "Convert to a consistent data type",
+        "confidence": 70,
+        "severity": "medium"
+      },
+      {
+        "id": 18,
+        "row": "multiple",
+        "field": "id3",
+        "issue_type": "outlier",
+        "description": "502 outliers detected (6.4%)",
+        "suggested_fix": "Review and handle outliers appropriately",
+        "confidence": 80,
+        "severity": "medium"
+      },
+      {
+        "id": 19,
+        "row": "multiple",
+        "field": "id4",
+        "issue_type": "outlier",
+        "description": "141 outliers detected (1.8%)",
+        "suggested_fix": "Review and handle outliers appropriately",
+        "confidence": 80,
+        "severity": "medium"
+      },
+      {
+        "id": 20,
+        "row": "multiple",
+        "field": "address_8",
+        "issue_type": "format",
+        "description": "Date-like format detected",
+        "suggested_fix": "Convert to a standard date format",
+        "confidence": 60,
+        "severity": "low"
+      }
+    ],
+    "summary": {
+      "total_rows": 7816,
+      "total_columns": 18,
+      "total_cells": 140688,
+      "missing_cells": 35303,
+      "duplicate_rows": 0,
+      "data_completeness": 74.91
+    }
+  },
+  "recommendations": [
+    {
+      "type": "missing_values",
+      "priority": "high",
+      "description": "Found 35303 missing values",
+      "action": "Use cleaning function to fill missing values",
+      "confidence": 85
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_1' has 260 missing values",
+      "action": "Fill missing values in 'address_1' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_2' has 7251 missing values",
+      "action": "Fill missing values in 'address_2' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'id1' has 1657 missing values",
+      "action": "Fill missing values in 'id1' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'company_name1' has 187 missing values",
+      "action": "Fill missing values in 'company_name1' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_3' has 191 missing values",
+      "action": "Fill missing values in 'address_3' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_4' has 191 missing values",
+      "action": "Fill missing values in 'address_4' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'id2' has 191 missing values",
+      "action": "Fill missing values in 'id2' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'company_name2' has 190 missing values",
+      "action": "Fill missing values in 'company_name2' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_5' has 5640 missing values",
+      "action": "Fill missing values in 'address_5' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_6' has 2477 missing values",
+      "action": "Fill missing values in 'address_6' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'id3' has 1959 missing values",
+      "action": "Fill missing values in 'id3' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'company_name3' has 216 missing values",
+      "action": "Fill missing values in 'company_name3' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_7' has 5899 missing values",
+      "action": "Fill missing values in 'address_7' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'address_8' has 4179 missing values",
+      "action": "Fill missing values in 'address_8' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'id4' has 4179 missing values",
+      "action": "Fill missing values in 'id4' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'company_name4' has 636 missing values",
+      "action": "Fill missing values in 'company_name4' column",
+      "confidence": 75
+    },
+    {
+      "type": "overall_quality",
+      "priority": "high",
+      "description": "Low quality score: 54.91/100",
+      "action": "Apply comprehensive cleaning and normalization",
+      "confidence": 80
+    }
+  ],
+  "cleaned_data_available": true,
+  "normalized_data_available": true
+}

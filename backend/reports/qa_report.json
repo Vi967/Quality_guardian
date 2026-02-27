@@ -1,0 +1,15 @@
+{
+  "missing_fields": {
+    "id": 0,
+    "company_name": 6,
+    "first_name": 0,
+    "middle_name": 500,
+    "last_name": 26,
+    "jobtitle": 0,
+    "people_email": 467,
+    "people_email_score": 467
+  },
+  "duplicates": 0,
+  "corrections": 1466,
+  "quality_score": 63.35
+}

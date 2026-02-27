@@ -1,0 +1,6 @@
+company_name,location,head_office,employee,suboffice_name,phone_number
+abc,pollachi,chennai,N/A,xyz,1234567890.0
+xyz,udumalpet,coimbatore,N/A,abc,N/A
+xxxxx,chennai,tiruppur,5.0,N/A,N/A
+vvvvvv,coimbatore,udumalpet,N/A,N/A,N/A
+adssdf,tiruppur,pollachi,N/A,N/A,N/A

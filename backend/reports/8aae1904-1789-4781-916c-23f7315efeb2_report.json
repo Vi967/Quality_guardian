@@ -1,0 +1,203 @@
+{
+  "report_id": "report_8aae1904-1789-4781-916c-23f7315efeb2_20251220_195623",
+  "generated_at": "2025-12-20T19:56:23.128239",
+  "dataset_info": {
+    "id": "8aae1904-1789-4781-916c-23f7315efeb2",
+    "filename": "cleaned.csv",
+    "records": 5,
+    "columns": [
+      "company_name",
+      "location",
+      "head_office",
+      "employee",
+      "suboffice_name",
+      "phone_number"
+    ],
+    "uploaded_at": "2025-12-20T19:56:23.043118"
+  },
+  "quality_analysis": {
+    "total_issues": 11,
+    "issues_by_type": {
+      "missing": 11
+    },
+    "quality_score": 72.5,
+    "detailed_issues": [
+      {
+        "row": 0,
+        "column": "employee",
+        "issue_type": "missing",
+        "description": "Missing value in employee",
+        "suggested_fix": "Provide value for employee",
+        "confidence": 100.0
+      },
+      {
+        "row": 1,
+        "column": "employee",
+        "issue_type": "missing",
+        "description": "Missing value in employee",
+        "suggested_fix": "Provide value for employee",
+        "confidence": 100.0
+      },
+      {
+        "row": 3,
+        "column": "employee",
+        "issue_type": "missing",
+        "description": "Missing value in employee",
+        "suggested_fix": "Provide value for employee",
+        "confidence": 100.0
+      },
+      {
+        "row": 4,
+        "column": "employee",
+        "issue_type": "missing",
+        "description": "Missing value in employee",
+        "suggested_fix": "Provide value for employee",
+        "confidence": 100.0
+      },
+      {
+        "row": 2,
+        "column": "suboffice_name",
+        "issue_type": "missing",
+        "description": "Missing value in suboffice_name",
+        "suggested_fix": "Provide value for suboffice_name",
+        "confidence": 100.0
+      },
+      {
+        "row": 3,
+        "column": "suboffice_name",
+        "issue_type": "missing",
+        "description": "Missing value in suboffice_name",
+        "suggested_fix": "Provide value for suboffice_name",
+        "confidence": 100.0
+      },
+      {
+        "row": 4,
+        "column": "suboffice_name",
+        "issue_type": "missing",
+        "description": "Missing value in suboffice_name",
+        "suggested_fix": "Provide value for suboffice_name",
+        "confidence": 100.0
+      },
+      {
+        "row": 1,
+        "column": "phone_number",
+        "issue_type": "missing",
+        "description": "Missing value in phone_number",
+        "suggested_fix": "Provide value for phone_number",
+        "confidence": 100.0
+      },
+      {
+        "row": 2,
+        "column": "phone_number",
+        "issue_type": "missing",
+        "description": "Missing value in phone_number",
+        "suggested_fix": "Provide value for phone_number",
+        "confidence": 100.0
+      },
+      {
+        "row": 3,
+        "column": "phone_number",
+        "issue_type": "missing",
+        "description": "Missing value in phone_number",
+        "suggested_fix": "Provide value for phone_number",
+        "confidence": 100.0
+      },
+      {
+        "row": 4,
+        "column": "phone_number",
+        "issue_type": "missing",
+        "description": "Missing value in phone_number",
+        "suggested_fix": "Provide value for phone_number",
+        "confidence": 100.0
+      }
+    ],
+    "column_stats": {
+      "company_name": {
+        "total_values": 5,
+        "missing_values": 0,
+        "unique_values": 5,
+        "data_type": "object"
+      },
+      "location": {
+        "total_values": 5,
+        "missing_values": 0,
+        "unique_values": 5,
+        "data_type": "object"
+      },
+      "head_office": {
+        "total_values": 5,
+        "missing_values": 0,
+        "unique_values": 5,
+        "data_type": "object"
+      },
+      "employee": {
+        "total_values": 5,
+        "missing_values": 4,
+        "unique_values": 1,
+        "data_type": "float64"
+      },
+      "suboffice_name": {
+        "total_values": 5,
+        "missing_values": 3,
+        "unique_values": 2,
+        "data_type": "object"
+      },
+      "phone_number": {
+        "total_values": 5,
+        "missing_values": 4,
+        "unique_values": 1,
+        "data_type": "float64"
+      }
+    },
+    "summary": {
+      "quality_level": "Good",
+      "total_issues": 11,
+      "estimated_fix_time": "5.5 minutes",
+      "recommendation": "Good data quality. Some cleaning needed."
+    }
+  },
+  "cleaning_results": {
+    "data": [
+      {
+        "company_name": "Abc",
+        "location": "pollachi",
+        "head_office": "chennai",
+        "employee": null,
+        "suboffice_name": "Xyz",
+        "phone_number": "+1 (234) 567-8900"
+      },
+      {
+        "company_name": "Xyz",
+        "location": "udumalpet",
+        "head_office": "coimbatore",
+        "employee": null,
+        "suboffice_name": "Abc",
+        "phone_number": null
+      },
+      {
+        "company_name": "Xxxxx",
+        "location": "chennai",
+        "head_office": "tiruppur",
+        "employee": "5.0",
+        "suboffice_name": null,
+        "phone_number": null
+      }
+    ],
+    "duplicates": [],
+    "cleaned_columns": [
+      "company_name",
+      "location",
+      "head_office",
+      "employee",
+      "suboffice_name",
+      "phone_number"
+    ],
+    "cleaned_file_path": "data/uploads/8aae1904-1789-4781-916c-23f7315efeb2_cleaned.csv"
+  },
+  "summary": {
+    "status": "processed",
+    "has_cleaned_data": true,
+    "total_issues": 11,
+    "quality_score": 72.5
+  }
+}

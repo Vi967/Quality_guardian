@@ -1,0 +1,196 @@
+{
+  "report_id": "report_dde457a4-f310-4b13-ae55-23450d41c432_20251225_181304",
+  "generated_at": "2025-12-25T18:13:04.680948",
+  "dataset_info": {
+    "dataset_id": "dde457a4-f310-4b13-ae55-23450d41c432",
+    "filename": "People_Issues(People_Issues).xlsx",
+    "records": 500,
+    "columns": [
+      "id",
+      "company_name",
+      "first_name",
+      "middle_name",
+      "last_name",
+      "jobtitle",
+      "people_email",
+      "people_email_score"
+    ],
+    "uploaded_at": "2025-12-25T18:12:32.993536"
+  },
+  "quality_analysis": {
+    "total_issues": 1466,
+    "issues_by_type": {
+      "missing": 5,
+      "invalid": 0,
+      "outlier": 0,
+      "format": 0,
+      "duplicate": 0
+    },
+    "quality_score": 43.35,
+    "column_stats": {
+      "id": {
+        "missing_values": 0,
+        "data_type": "int64",
+        "unique_values": 500,
+        "mean": 250.5,
+        "std": 144.4818327679989,
+        "min": 1.0,
+        "max": 500.0,
+        "median": 250.5
+      },
+      "company_name": {
+        "missing_values": 6,
+        "data_type": "object",
+        "unique_values": 451
+      },
+      "first_name": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 365
+      },
+      "middle_name": {
+        "missing_values": 500,
+        "data_type": "float64",
+        "unique_values": 0
+      },
+      "last_name": {
+        "missing_values": 26,
+        "data_type": "object",
+        "unique_values": 423
+      },
+      "jobtitle": {
+        "missing_values": 0,
+        "data_type": "object",
+        "unique_values": 245
+      },
+      "people_email": {
+        "missing_values": 467,
+        "data_type": "object",
+        "unique_values": 33
+      },
+      "people_email_score": {
+        "missing_values": 467,
+        "data_type": "float64",
+        "unique_values": 3,
+        "mean": 81.36363636363636,
+        "std": 15.656105402162964,
+        "min": 60.0,
+        "max": 99.0,
+        "median": 90.0
+      }
+    },
+    "detailed_issues": [
+      {
+        "id": 1,
+        "row": "multiple",
+        "field": "company_name",
+        "issue_type": "missing",
+        "description": "6 missing values (1.2%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 2,
+        "row": "multiple",
+        "field": "middle_name",
+        "issue_type": "missing",
+        "description": "500 missing values (100.0%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 3,
+        "row": "multiple",
+        "field": "last_name",
+        "issue_type": "missing",
+        "description": "26 missing values (5.2%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 60,
+        "severity": "low"
+      },
+      {
+        "id": 4,
+        "row": "multiple",
+        "field": "people_email",
+        "issue_type": "missing",
+        "description": "467 missing values (93.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      },
+      {
+        "id": 5,
+        "row": "multiple",
+        "field": "people_email_score",
+        "issue_type": "missing",
+        "description": "467 missing values (93.4%)",
+        "suggested_fix": "Fill with appropriate value (0 for numeric, 'null' for categorical)",
+        "confidence": 90,
+        "severity": "high"
+      }
+    ],
+    "summary": {
+      "total_rows": 500,
+      "total_columns": 8,
+      "total_cells": 4000,
+      "missing_cells": 1466,
+      "duplicate_rows": 0,
+      "data_completeness": 63.35
+    }
+  },
+  "recommendations": [
+    {
+      "type": "missing_values",
+      "priority": "high",
+      "description": "Found 1466 missing values",
+      "action": "Use cleaning function to fill missing values",
+      "confidence": 85
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'company_name' has 6 missing values",
+      "action": "Fill missing values in 'company_name' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'middle_name' has 500 missing values",
+      "action": "Fill missing values in 'middle_name' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'last_name' has 26 missing values",
+      "action": "Fill missing values in 'last_name' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'people_email' has 467 missing values",
+      "action": "Fill missing values in 'people_email' column",
+      "confidence": 75
+    },
+    {
+      "type": "column_issue",
+      "priority": "medium",
+      "description": "Column 'people_email_score' has 467 missing values",
+      "action": "Fill missing values in 'people_email_score' column",
+      "confidence": 75
+    },
+    {
+      "type": "overall_quality",
+      "priority": "high",
+      "description": "Low quality score: 43.35/100",
+      "action": "Apply comprehensive cleaning and normalization",
+      "confidence": 80
+    }
+  ],
+  "cleaned_data_available": true,
+  "normalized_data_available": true
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "company_name": "Abc",
+    "location": "pollachi",
+    "head_office": "chennai",
+    "employee": null,
+    "suboffice_name": "Xyz",
+    "phone_number": "+1 (234) 567-8900"
+  },
+  {
+    "company_name": "Xyz",
+    "location": "udumalpet",
+    "head_office": "coimbatore",
+    "employee": null,
+    "suboffice_name": "Abc",
+    "phone_number": null
+  },
+  {
+    "company_name": "Xxxxx",
+    "location": "chennai",
+    "head_office": "tiruppur",
+    "employee": 5.0,
+    "suboffice_name": null,
+    "phone_number": null
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "report_id": "report_b89b651c-8082-4f4a-8e04-5354c0a77e68_20251222_215027",
+  "generated_at": "2025-12-22T21:50:27.208334",
+  "dataset_info": {
+    "id": "b89b651c-8082-4f4a-8e04-5354c0a77e68",
+    "filename": "example.csv.xlsx",
+    "records": 5,
+    "columns": [
+      "company_name",
+      "location",
+      "head_office",
+      "employee",
+      "suboffice_name",
+      "phone_number"
+    ],
+    "uploaded_at": "2025-12-22T21:50:27.141598",
+    "file_extension": ".xlsx"
+  },
+  "quality_analysis": {},
+  "cleaned_data_available": true,
+  "normalized_data_available": true,
+  "summary": {
+    "total_issues": 0,
+    "quality_score": 0
+  }
+}

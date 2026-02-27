@@ -1,0 +1,13 @@
+{
+  "missing_fields": {
+    "company_name": 0,
+    "location": 0,
+    "head_office": 0,
+    "employee": 4,
+    "suboffice_name": 3,
+    "phone_number": 4
+  },
+  "duplicates": 0,
+  "corrections": 11,
+  "quality_score": 63.33
+}

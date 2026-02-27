@@ -1,0 +1,43 @@
+.error-card {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.error-card h3 {
+  color: #dc2626;
+  margin-bottom: 8px;
+}
+
+.error-card p {
+  color: #7f1d1d;
+  margin-bottom: 16px;
+}
+
+.loading-card {
+  text-align: center;
+  padding: 48px;
+}
+
+.loading-card .spinner {
+  width: 60px;
+  height: 60px;
+  border: 4px solid #f1f5f9;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 24px;
+}
+
+.loading-card p {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.loading-subtext {
+  color: #64748b;
+  font-size: 14px;
+}

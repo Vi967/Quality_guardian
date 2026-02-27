@@ -1,0 +1,134 @@
+{
+  "rows": 500,
+  "columns": 8,
+  "missing_fields": {
+    "id": 0,
+    "company_name": 6,
+    "first_name": 0,
+    "middle_name": 500,
+    "last_name": 26,
+    "jobtitle": 0,
+    "people_email": 467,
+    "people_email_score": 467
+  },
+  "duplicates": 0,
+  "corrections": 1466,
+  "quality_score": 63.35,
+  "semantic_matches": {
+    "company_name": [
+      {
+        "value_1": "Royal Bank Of Scotland",
+        "value_2": "Royal Bank of Scotland",
+        "confidence": 1.0
+      },
+      {
+        "value_1": "Royal Bank Of Scotland",
+        "value_2": "Bank of Scotland",
+        "confidence": 0.95
+      },
+      {
+        "value_1": "Nhs",
+        "value_2": "NHS",
+        "confidence": 1.0
+      },
+      {
+        "value_1": "Self Employed",
+        "value_2": "Self-employed",
+        "confidence": 0.98
+      },
+      {
+        "value_1": "self",
+        "value_2": "Self",
+        "confidence": 1.0
+      },
+      {
+        "value_1": "Chelsea Football Club",
+        "value_2": "Chelsea",
+        "confidence": 0.86
+      },
+      {
+        "value_1": "British Airways",
+        "value_2": "British Airways Plc",
+        "confidence": 0.88
+      },
+      {
+        "value_1": "Test",
+        "value_2": "Testing",
+        "confidence": 0.91
+      },
+      {
+        "value_1": "Royal Bank of Scotland",
+        "value_2": "Bank of Scotland",
+        "confidence": 0.95
+      },
+      {
+        "value_1": "Royalmail",
+        "value_2": "Royal Mail",
+        "confidence": 0.88
+      }
+    ],
+    "first_name": [
+      {
+        "value_1": "Kirsty",
+        "value_2": "Kirsty L",
+        "confidence": 0.89
+      },
+      {
+        "value_1": "Test",
+        "value_2": "Testing",
+        "confidence": 0.91
+      }
+    ],
+    "last_name": [
+      {
+        "value_1": "Lewis",
+        "value_2": "David Lewis",
+        "confidence": 0.9
+      },
+      {
+        "value_1": "Test",
+        "value_2": "Testing",
+        "confidence": 0.91
+      }
+    ],
+    "jobtitle": [
+      {
+        "value_1": "BA",
+        "value_2": "Ba",
+        "confidence": 1.0
+      },
+      {
+        "value_1": "Engineer",
+        "value_2": "Mechanical Engineer",
+        "confidence": 0.89
+      },
+      {
+        "value_1": "Project Development Manager",
+        "value_2": "Project Manager",
+        "confidence": 0.92
+      },
+      {
+        "value_1": "Project Manager",
+        "value_2": "Senior Project Manager",
+        "confidence": 0.87
+      },
+      {
+        "value_1": "Plasterer",
+        "value_2": "Plastering",
+        "confidence": 0.86
+      },
+      {
+        "value_1": "Director Of Finance And Operations",
+        "value_2": "Finance Director",
+        "confidence": 0.92
+      },
+      {
+        "value_1": "Test",
+        "value_2": "Testing",
+        "confidence": 0.91
+      }
+    ],
+    "people_email": []
+  },
+  "ai_model": "MiniLM (all-MiniLM-L6-v2)"
+}

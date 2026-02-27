@@ -1,0 +1,42 @@
+[
+  {
+    "company_name": "abc",
+    "location": "pollachi",
+    "head_office": "chennai",
+    "employee": "0.0",
+    "suboffice_name": "xyz",
+    "phone_number": "1234567890.0"
+  },
+  {
+    "company_name": "xyz",
+    "location": "udumalpet",
+    "head_office": "coimbatore",
+    "employee": "0.0",
+    "suboffice_name": "abc",
+    "phone_number": "0.0"
+  },
+  {
+    "company_name": "xxxxx",
+    "location": "chennai",
+    "head_office": "tiruppur",
+    "employee": "5.0",
+    "suboffice_name": null,
+    "phone_number": "0.0"
+  },
+  {
+    "company_name": "vvvvvv",
+    "location": "coimbatore",
+    "head_office": "udumalpet",
+    "employee": "0.0",
+    "suboffice_name": null,
+    "phone_number": "0.0"
+  },
+  {
+    "company_name": "adssdf",
+    "location": "tiruppur",
+    "head_office": "pollachi",
+    "employee": "0.0",
+    "suboffice_name": null,
+    "phone_number": "0.0"
+  }
+]
